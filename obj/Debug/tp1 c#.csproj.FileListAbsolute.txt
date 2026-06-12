@@ -1,0 +1,7 @@
+C:\Users\USUARIO\OneDrive\Documentos\ejercicos 1 c#\clase 12-6 programacion\tp1 c#\obj\Debug\tp1 c#.csproj.AssemblyReference.cache
+C:\Users\USUARIO\OneDrive\Documentos\ejercicos 1 c#\clase 12-6 programacion\tp1 c#\obj\Debug\tp1 c#.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\OneDrive\Documentos\ejercicos 1 c#\clase 12-6 programacion\tp1 c#\bin\Debug\tp1 c#.exe.config
+C:\Users\USUARIO\OneDrive\Documentos\ejercicos 1 c#\clase 12-6 programacion\tp1 c#\bin\Debug\tp1 c#.exe
+C:\Users\USUARIO\OneDrive\Documentos\ejercicos 1 c#\clase 12-6 programacion\tp1 c#\bin\Debug\tp1 c#.pdb
+C:\Users\USUARIO\OneDrive\Documentos\ejercicos 1 c#\clase 12-6 programacion\tp1 c#\obj\Debug\tp1 c#.exe
+C:\Users\USUARIO\OneDrive\Documentos\ejercicos 1 c#\clase 12-6 programacion\tp1 c#\obj\Debug\tp1 c#.pdb
